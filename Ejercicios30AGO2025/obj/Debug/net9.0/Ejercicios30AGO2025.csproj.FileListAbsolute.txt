@@ -1,0 +1,15 @@
+C:\Users\cbara\OneDrive\Documentos\programacion2025\ejercicios en clase\Ejercicios30AGO2025\Ejercicios30AGO2025\bin\Debug\net9.0\Ejercicios30AGO2025.exe
+C:\Users\cbara\OneDrive\Documentos\programacion2025\ejercicios en clase\Ejercicios30AGO2025\Ejercicios30AGO2025\bin\Debug\net9.0\Ejercicios30AGO2025.deps.json
+C:\Users\cbara\OneDrive\Documentos\programacion2025\ejercicios en clase\Ejercicios30AGO2025\Ejercicios30AGO2025\bin\Debug\net9.0\Ejercicios30AGO2025.runtimeconfig.json
+C:\Users\cbara\OneDrive\Documentos\programacion2025\ejercicios en clase\Ejercicios30AGO2025\Ejercicios30AGO2025\bin\Debug\net9.0\Ejercicios30AGO2025.dll
+C:\Users\cbara\OneDrive\Documentos\programacion2025\ejercicios en clase\Ejercicios30AGO2025\Ejercicios30AGO2025\bin\Debug\net9.0\Ejercicios30AGO2025.pdb
+C:\Users\cbara\OneDrive\Documentos\programacion2025\ejercicios en clase\Ejercicios30AGO2025\Ejercicios30AGO2025\obj\Debug\net9.0\Ejercicios30AGO2025.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\cbara\OneDrive\Documentos\programacion2025\ejercicios en clase\Ejercicios30AGO2025\Ejercicios30AGO2025\obj\Debug\net9.0\Ejercicios30AGO2025.AssemblyInfoInputs.cache
+C:\Users\cbara\OneDrive\Documentos\programacion2025\ejercicios en clase\Ejercicios30AGO2025\Ejercicios30AGO2025\obj\Debug\net9.0\Ejercicios30AGO2025.AssemblyInfo.cs
+C:\Users\cbara\OneDrive\Documentos\programacion2025\ejercicios en clase\Ejercicios30AGO2025\Ejercicios30AGO2025\obj\Debug\net9.0\Ejercicios30AGO2025.csproj.CoreCompileInputs.cache
+C:\Users\cbara\OneDrive\Documentos\programacion2025\ejercicios en clase\Ejercicios30AGO2025\Ejercicios30AGO2025\obj\Debug\net9.0\Ejercicios30AGO2025.sourcelink.json
+C:\Users\cbara\OneDrive\Documentos\programacion2025\ejercicios en clase\Ejercicios30AGO2025\Ejercicios30AGO2025\obj\Debug\net9.0\Ejercicios30AGO2025.dll
+C:\Users\cbara\OneDrive\Documentos\programacion2025\ejercicios en clase\Ejercicios30AGO2025\Ejercicios30AGO2025\obj\Debug\net9.0\refint\Ejercicios30AGO2025.dll
+C:\Users\cbara\OneDrive\Documentos\programacion2025\ejercicios en clase\Ejercicios30AGO2025\Ejercicios30AGO2025\obj\Debug\net9.0\Ejercicios30AGO2025.pdb
+C:\Users\cbara\OneDrive\Documentos\programacion2025\ejercicios en clase\Ejercicios30AGO2025\Ejercicios30AGO2025\obj\Debug\net9.0\Ejercicios30AGO2025.genruntimeconfig.cache
+C:\Users\cbara\OneDrive\Documentos\programacion2025\ejercicios en clase\Ejercicios30AGO2025\Ejercicios30AGO2025\obj\Debug\net9.0\ref\Ejercicios30AGO2025.dll
